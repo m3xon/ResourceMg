@@ -35,7 +35,7 @@ xhtml2pdf = "^0.2.13"
 
 
 [tool.poetry.group.dev.dependencies]
-setuptools = "^70.0.0"
+setuptools = "^78.1.1"
 
 [build-system]
 requires = ["poetry-core"]
